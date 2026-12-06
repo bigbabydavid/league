@@ -175,7 +175,7 @@
     display:flex;align-items:center;justify-content:center}
   .modal-close:hover{color:var(--accent);border-color:var(--accent)}
   .modal-head{display:flex;align-items:center;gap:14px;margin-bottom:12px;padding-right:38px}
-  .modal-headshot{width:72px;height:72px;border-radius:50%;object-fit:cover;background:#E9EEF4;
+  .modal-headshot{width:72px;height:72px;border-radius:50%;object-fit:cover;background:#B8BBBF;
     border:2px solid var(--grid);flex:none}
   .modal-name{font-family:"Anton",sans-serif;font-size:21px;letter-spacing:.3px;line-height:1.1}
   .modal-sub{color:var(--dim);font-family:"Sofia Sans Extra Condensed",sans-serif;font-weight:800;
@@ -327,7 +327,7 @@
     background-repeat:no-repeat,repeat; background-size:100% 5px,auto; background-position:top left,top left;
     box-sizing:border-box; opacity:0; pointer-events:none; transition:opacity .35s ease}
   .lt-bar.lt-visible{opacity:1}
-  .lt-headshot{width:152px;height:152px;border-radius:50%;object-fit:cover;background:#E9EEF4;
+  .lt-headshot{width:152px;height:152px;border-radius:50%;object-fit:cover;background:#B8BBBF;
     border:5px solid #F5F7FA;flex:none}
   /* Matchup graphics (BvP pushes) show both players' headshots side by side in the same corner
      the single headshot normally occupies, instead of adding a second name label elsewhere — both
@@ -335,7 +335,7 @@
   .lt-headshot-wrap{position:relative;width:152px;height:152px;flex:none}
   .lt-headshot-wrap .lt-headshot{position:absolute;top:0;left:0}
   .lt-headshot-wrap .lt-headshot-b{position:absolute;width:152px;height:152px;border-radius:50%;
-    object-fit:cover;background:#E9EEF4;border:5px solid #F5F7FA;display:none}
+    object-fit:cover;background:#B8BBBF;border:5px solid #F5F7FA;display:none}
   .lt-headshot-wrap.lt-matchup{width:320px}
   .lt-headshot-wrap.lt-matchup .lt-headshot{width:136px;height:136px;top:8px;left:0}
   .lt-headshot-wrap.lt-matchup .lt-headshot-b{display:block;width:136px;height:136px;top:8px;left:184px}
@@ -3739,7 +3739,7 @@ async function renderLowerThird(data, row, pid) {
     ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.closePath();
     if (image) {
       ctx.save(); ctx.clip();
-      ctx.fillStyle = '#E9EEF4'; ctx.fillRect(cx - r, cy - r, r * 2, r * 2);   // light backing so cut-out photos read on the navy bar
+      ctx.fillStyle = '#B8BBBF'; ctx.fillRect(cx - r, cy - r, r * 2, r * 2);   // the gray the MLB headshots always sat on, so ESPN's cut-outs match
       const size = r * 2, scale = Math.max(size / image.width, size / image.height);
       const iw = image.width * scale, ih = image.height * scale;
       ctx.drawImage(image, cx - iw / 2, cy - ih / 2, iw, ih);
